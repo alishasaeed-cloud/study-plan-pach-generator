@@ -2,7 +2,7 @@ import json, os, time
 import streamlit as st
 from groq import Groq
 
-MODEL = "llama-3.3-70b-versatile"
+MODEL = "openai/gpt-oss-120b"
 MAX_ROUNDS = 2          # maximum review -> refine loops
 
 def get_key():
